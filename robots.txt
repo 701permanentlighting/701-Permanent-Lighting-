@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://701permanentlighting.com/sitemap.xml
